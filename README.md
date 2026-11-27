@@ -9,6 +9,12 @@ Traders Time is a cross-platform Expo app for recurring 15-minute trading-candle
 3. Run `npx expo start`.
 4. Open the project in Expo Go for development, or use an Android/iOS development build for native notification behavior.
 
+## Open the website
+
+The web app is hosted at <https://gathima14-cyber.github.io/Traders-Time-app/>. GitHub Actions rebuilds and publishes it whenever changes are pushed to `main`. Paste this URL into Appilix to wrap the website as an app.
+
+To build the website locally, run `npx expo export --platform web`; the static site is written to `dist`.
+
 ## Build an installable app
 
 Install the EAS CLI, sign in to an Expo account, then run `eas build:configure` and `eas build --platform all`. EAS produces installable Android and iOS builds; store distribution and signing credentials are managed in the associated Expo account.
