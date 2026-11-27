@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Traders Time",
+    "slug": "traders-time",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1110"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "traders-time"
+        }
+      ],
+      "expo-document-picker"
+    ]
+  }
+}

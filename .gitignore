@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+build/
+.DS_Store
+*.pem
+.env
+.env.*
+!.env.example
